@@ -1,0 +1,13 @@
+{
+  "domain": "ring_device_fix",
+  "name": "Ring Device Fix",
+  "version": "1.0.0",
+  "config_flow": true,
+  "documentation": "https://github.com/kevinbaluha/ha-ring-device-fix",
+  "issue_tracker": "https://github.com/kevinbaluha/ha-ring-device-fix/issues",
+  "dependencies": [],
+  "codeowners": ["@kevinbaluha"],
+  "requirements": [],
+  "iot_class": "local_push",
+  "integration_type": "service"
+}

@@ -1,0 +1,14 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ring Device Fix",
+        "description": "This integration patches the Ring library to recognize newer Ring devices (Floodlight Cam 2K, Floodlight Cam Pro 2nd Gen, Outdoor Cam Plus, Indoor Cam Plus) that show as 'Unknown Stickup Cam' in Home Assistant.\n\nClick Submit to enable the patch. After setup, reload the Ring integration for changes to take effect."
+      }
+    },
+    "abort": {
+      "already_configured": "Ring Device Fix is already configured."
+    },
+    "error": {}
+  }
+}
